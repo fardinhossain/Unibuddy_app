@@ -1,0 +1,65 @@
+name: unibuddy
+description: A university buddy app for students to chat, calculate CGPA, create polls, and more.
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.17.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  appwrite: 17.0.0
+  app_links: ^3.4.5 
+
+  # UI Components
+  cupertino_icons: ^1.0.8
+  flutter_signin_button: ^2.0.0
+  
+  # HTTP client for API calls
+  http: ^1.1.0
+  
+  # PDF generation
+  pdf: ^3.10.4         # The core package for creating PDF documents
+  printing: ^5.11.0    # For previewing and printing the PDF
+  image: ^4.2.0        # For simple image processing (flatten transparency)
+
+  # Permissions
+  permission_handler: ^11.0.1 # To ask the user for permission to save files
+  
+  # File operations
+  open_file: ^3.3.2    # To open the generated PDF file
+  file_selector: ^1.0.3
+  path: ^1.9.0
+  path_provider: ^2.1.0
+  shared_preferences: ^2.2.2
+  intl: ^0.19.0
+  flutter_local_notifications: ^17.1.2
+  timezone: ^0.9.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+
+  flutter_lints: ^5.0.0
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icon/
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/icon.png"
+

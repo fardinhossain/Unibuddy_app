@@ -1,0 +1,9 @@
+{
+  "name": "delete-conversation",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "dependencies": {
+    "node-appwrite": "^14.0.0"
+  }
+}
