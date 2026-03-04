@@ -255,8 +255,8 @@ dependencies:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/fardinhossain/unibuddy.git
-   cd unibuddy
+   git clone https://github.com/fardinhossain/Unibuddy_app.git
+   cd Unibuddy_app
    ```
 
 2. **Install dependencies**
